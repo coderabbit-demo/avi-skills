@@ -1,0 +1,9 @@
+{
+  "name": "product-quiz",
+  "description": "Generate a quiz of the product, with questions sourced from customer interactions",
+  "version": "0.0.1",
+  "author": {
+    "name": "Avi Greenbury",
+    "email": "avi@coderabbit.ai"
+  }
+}

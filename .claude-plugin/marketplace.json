@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "avi-skills",
+  "version": "0.0.1",
+  "description": "My 133t skillz",
+  "owner": {
+    "name": "Avi Greenbury"
+  },
+  "plugins": [
+    {
+      "name": "product-quiz",
+      "source": "./plugins/product-quiz",
+      "description": "Be asked questions about CodeRabbit, to help prove (and improve!) product knowledge",
+      "category": "learning"
+    }
+  ]
+}
