@@ -1,6 +1,10 @@
 # product-quiz
 
-Get quizzed on the product, using real questions from customers. 
+Get quizzed on the product, using real questions from customers.
+
+## Install
+
+See the README at the root of this repo: [/README.md](../..//README.md)
 
 ## Usage
 

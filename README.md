@@ -3,13 +3,21 @@
 Avi's Skills playground. Use these if you like, tell me before you depend on them :)
 
 # Installation
-In Claude Code:
+
+## Claude Code
+
+Add the marketplace then install a plugin:
 
     /plugin marketplace add coderabbit-demo/avi-skills
+    /plugin install product-quiz@avi-skills
 
-then install a plugin:
+## Desktop App
 
-* `/plugin install product-quiz@avi-skills`
+First have the Github connector set up
+
+Then use Settings->Customize, choose 'Plugins' from the top (_not_ Skills!), then click the '+Add' button and enter `https://github.com/coderabbit-demo/avi-skills` as the URL, to add this marketplace. 
+
+You will then be able to search for these skills using the search box at the top.
 
 # Available Plugins:
 
