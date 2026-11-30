@@ -103,14 +103,22 @@ if they try that, tell them this and wait for them to try again, but don't mark 
 
 ## 6. Summarise
 
-After the last question: per-question scores, totals, and the weakest topics to revisit. Mention
+Pause for input after printing the last question; offer the user a summary
+
+The summary will be made up of per-question scores, totals, and the weakest topics to revisit. Mention
 questions where the user needed help.
 
 List each question that could not be answered by the documentation and for which we have a 
 (probably) correct answer from the call/email/ticket and suggest the user ask in #documentation on
 slack for these to be documented. 
 
-Also list those for which there is no known-answer because they were also not answered in the 
-source, and suggest the user figure out the right answer and raise these in #documentation too.
+Before declaring a response incorrect or undocumented, consult [documentation_gaps.md](documentation_gaps.md);
+this file details topics that are (intentionally) undocumented, and may also contain a known-correct
+answer.
+
+For those where there is no known answer because they were also not answered in the source, check
+the topic is not listed in [documentation_gaps.md](documentation_gaps.md)
+and if not, suggest the user figure out the right answer and raise these in #documentation too
+
 
 <!-- TODO: persist results anywhere? (probably not at first) -->
