@@ -13,7 +13,11 @@ Arguments: number of questions (default 5),  subject (optional, defaults to ever
 
 ## 1. Resolve the subject
 
-If given a subject, look it up in [subjects.md](subjects.md) to get its search terms per source. 
+If given a subject, look it up in [subjects.md](subjects.md) to get its search terms per source.
+
+Where more than one entry in subjects.md matches the given subject, ask the user to clarify. Always
+do this around Security - check whether the user meant CodeRabbit Security the product, or 
+CodeRabbit security the aspect.
 
 If the subject you are given is not in subjects.md, list the available subject names to the user and
 ask them to try again.
