@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://www.coderabbit.ai/integrations/schema.v2.json
+reviews:
+  profile: chill
+  path_instructions:
+    - path: "**/SKILL.md"
+      instructions: Check the YAML frontmatter is valid and has name and description. The description should say when to trigger the skill. Flag instructions that are ambiguous, contradict each other, or point at files that don't exist.
+    - path: "**/.claude-plugin/plugin.json"
+      instructions: Check name matches its directory and is in its marketplace entry. Remind about a version bump when skill content changes, since installs are cached by version.
+    - path: .claude-plugin/marketplace.json
+      instructions: Check each source path exists and its name matches that plugin's plugin.json.
+    - path: plugins/*/skills/**/*.md
+      instructions: "These are prompts for an agent: review for clarity and consistency with SKILL.md, not prose style. Remind about a version bump when skill content changes, since installs are cached by version."
