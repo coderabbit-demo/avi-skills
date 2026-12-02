@@ -9,4 +9,4 @@ reviews:
     - path: .claude-plugin/marketplace.json
       instructions: Check each source path exists and its name matches that plugin's plugin.json.
     - path: plugins/*/skills/**/*.md
-      instructions: "These are prompts for an agent: review for clarity and consistency with SKILL.md, not prose style."
+      instructions: "These are prompts for an agent: review for clarity and consistency with SKILL.md, not prose style. Remind about a version bump when skill content changes, since installs are cached by version."
