@@ -46,8 +46,8 @@ Search terms per subject, per source. Keys are what the user types.
 ### config
 
 - aliases: config-session
-- gong: Customer questions that arose from Config Sessions and Config Working Sessions, around 
-  severity thresholds, auto-approval, pre-merge-checks, seat-assignment and wider questions 
+- gong: Customer questions that arose from Config Sessions and Config Working Sessions, around
+  severity thresholds, auto-approval, pre-merge-checks, seat-assignment and wider questions
   on best-practices, workflows, team structure and shape and ways of making better-use of CodeRabbit.
 - notes: specific config keys and default values are still not required; giving a specific-but-wrong
   answer is incorrect, but saying "there is a number and I don't know it" is a pass.
@@ -101,7 +101,7 @@ Search terms per subject, per source. Keys are what the user types.
   plans, failing CI, merge conflicts or security findings into cloud tasks; writing a plan first
   and steering it; delivery as a direct commit, stacked PR or proposed patch; and starting tasks
   from Jira or Linear issues"
-- notes: Docs answers are under code/*.md; Automations and Fix comments are related. Agent minutes
+- notes: Docs answers are under code/*.md; Automations and Fix comments are related. Agent Credits
   are billed separately - grade on knowing that, per step 5's rule on limits.
 
 ### verify
